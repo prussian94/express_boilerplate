@@ -1,0 +1,2 @@
+# Same line endings on every system, so that Prettier and git agree everywhere.
+* text=auto eol=lf
