@@ -1,8 +1,4 @@
 {
-	"semi": true,
 	"singleQuote": true,
-	"tabWidth": 2,
-	"useTabs": true,
-	"ignoreIndentation": true,
-	"endOfLine": "auto"
+	"useTabs": true
 }

@@ -1,27 +1,16 @@
 {
 	"compilerOptions": {
-		"module": "CommonJS",
-		"esModuleInterop": true,
-		"resolveJsonModule": true,
-		"moduleResolution": "node",
-		"outDir": "./dist",
-		"target": "ESNext",
-		"lib": ["ESNext", "DOM"],
-		"baseUrl": "./",
-		"paths": {
-			"@controllers/*": ["src/controllers/*"],
-			"@enums/*": ["src/enums/*"],
-			"@exceptions/*": ["src/exceptions/*"],
-			"@helpers/*": ["src/helpers/*"],
-			"@models/*": ["src/models/*"],
-			"@services/*": ["src/services/*"],
-			"@utils/*": ["src/utils/*"],
-			"@middlewares/*": ["src/middlewares/*"],
-			"@routes/*": ["src/routes/*"],
-			"@config/*": ["src/config/*"]
-		}
+		"target": "es2024",
+		"lib": ["es2024"],
+		"module": "nodenext",
+		"types": ["node"],
+		"strict": true,
+		"noUncheckedIndexedAccess": true,
+		"erasableSyntaxOnly": true,
+		"verbatimModuleSyntax": true,
+		"rewriteRelativeImportExtensions": true,
+		"skipLibCheck": true,
+		"noEmit": true
 	},
-
-	"include": ["src/**/*.ts"],
-	"exclude": ["node_modules"]
+	"include": ["src", "vitest.config.ts"]
 }
